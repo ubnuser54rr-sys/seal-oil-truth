@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>海豹油的真相：從商品到保育</title>
+<style>
+:root{--deep:#06294a;--mid:#0b5c8f;--light:#d9eefa;--bg:#f5fafd;--card:#fff;--tx:#14283a;--mut:#53687a;--ok:#1b7f5c;--warn:#b86a00;--no:#a33a3a;--bd:#cfe3ef;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--tx);line-height:1.8}
+nav{position:sticky;top:0;z-index:20;background:var(--deep);display:flex;align-items:center;justify-content:space-between;padding:.6rem 1rem;flex-wrap:wrap}
+nav b{color:#fff}nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:#cfe8f7;text-decoration:none;padding:.3rem .7rem;border-radius:6px;font-size:.92rem}nav a:hover,nav a.on{background:var(--mid);color:#fff}
+#mb{display:none;background:none;border:1px solid #7fb5d6;color:#fff;border-radius:6px;padding:.2rem .6rem;font-size:1.1rem}
+@media(max-width:820px){#mb{display:block}nav ul{display:none;width:100%;flex-direction:column}nav ul.open{display:flex}}
+section{padding:4rem 1.2rem}.w{max-width:1000px;margin:auto}
+h2{color:var(--deep);font-size:1.8rem;margin:0 0 .4rem}h3{color:var(--mid);margin:1.5rem 0 .5rem}
+.sub{color:var(--mut);margin-bottom:1.5rem}
+#home{background:linear-gradient(180deg,#06294a,#0b5c8f 70%,#4fa3d1);color:#fff;text-align:center;padding-top:5rem;position:relative;overflow:hidden}
+#home h1{font-size:clamp(2rem,6vw,3.4rem);margin:.3rem 0}.q{font-size:1.25rem;color:#d9eefa;max-width:640px;margin:1rem auto 2rem}
+.btn{display:inline-block;background:#fff;color:var(--deep);border:0;padding:.8rem 2rem;border-radius:30px;font-size:1.05rem;font-weight:700;cursor:pointer;text-decoration:none;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0005}
+.art{max-width:760px;margin:2rem auto 0;display:block;width:100%}
+.bub{animation:rise 6s infinite ease-in}@keyframes rise{from{transform:translateY(0);opacity:.8}to{transform:translateY(-120px);opacity:0}}
+.fish{animation:sw 14s linear infinite}@keyframes sw{from{transform:translateX(-80px)}to{transform:translateX(820px)}}
+.seal{animation:fl 4s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:1.1rem 1.2rem;box-shadow:0 2px 8px #0b5c8f12}
+.card h4{margin:.2rem 0 .4rem;color:var(--deep)}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:.05rem .6rem;border-radius:20px;color:#fff}
+.t-ok{background:var(--ok)}.t-w{background:var(--warn)}.t-no{background:var(--no)}
+.src{font-size:.82rem;color:var(--mut);margin-top:.5rem}.src a{color:var(--mid)}
+.alt{background:var(--light)}
+.bars{margin:1rem 0}.bar{display:flex;align-items:center;gap:.6rem;margin:.5rem 0;font-size:.92rem}.bar span:first-child{width:6.5rem;flex:none}
+.bar i{display:block;height:26px;background:linear-gradient(90deg,var(--mid),#4fa3d1);border-radius:6px;width:0;transition:width 1.2s;color:#fff;font-style:normal;padding-left:.5rem;line-height:26px;white-space:nowrap}
+.note{border-left:5px solid var(--warn);background:#fff7e8;padding:.7rem 1rem;border-radius:8px;margin:1rem 0;color:#5a3a00}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem}th,td{border:1px solid var(--bd);padding:.5rem .7rem;text-align:left;vertical-align:top}th{background:var(--deep);color:#fff}
+.tw{overflow-x:auto}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:.7rem 1rem;margin:.5rem 0;font:inherit;color:inherit;cursor:pointer}.opt:hover{border-color:var(--mid)}
+.opt.right{border-color:var(--ok);background:#e6f6ef}.opt.wrong{border-color:var(--no);background:#fbeaea}
+.fb{margin-top:.8rem;padding:.8rem 1rem;background:var(--light);border-radius:10px;display:none}
+.prog{height:8px;background:var(--bd);border-radius:6px;margin-bottom:1rem}.prog div{height:100%;background:var(--mid);border-radius:6px;width:0;transition:.4s}
+.btn2{background:var(--mid);color:#fff;border:0;border-radius:8px;padding:.6rem 1.4rem;font:inherit;cursor:pointer;margin-top:.8rem}
+ol.st li{margin:.5rem 0}
+footer{background:var(--deep);color:#b9d6e8;padding:2rem 1.2rem;font-size:.85rem}footer a{color:#8fd0f5}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1a28;--card:#10283b;--tx:#e6f1f8;--mut:#9db7c8;--bd:#1f4660;--light:#0f3047;--deep:#7cc4ee}nav{background:#04182a}nav b{color:#fff}h2{color:#a8dcf8}.card h4{color:#a8dcf8}.note{background:#3a2a0a;color:#f5dca8}.opt.right{background:#12382b}.opt.wrong{background:#3b1c1c}th{background:#0b3a5e}}
+</style></head><body>
+<nav><b>🦭 海豹油的真相</b><button id="mb" aria-label="選單">☰</button>
+<ul id="menu"><li><a href="#home">首頁</a></li><li><a href="#know">認識海豹油</a></li><li><a href="#trade">國際貿易</a></li><li><a href="#wild">保育問題</a></li><li><a href="#quiz">消費者互動</a></li><li><a href="#act">我們能做什麼</a></li></ul></nav>
+
+<section id="home"><div class="w">
+<div>SDG 14 · 保育海洋生態</div>
+<h1>海豹油的真相：從商品到保育</h1>
+<p class="q">你手上那瓶「海洋保健品」，是從哪裡來的？<br>它的背後，和野生動物保育有什麼關係？</p>
+<a class="btn" href="#know">開始探索 ↓</a>
+<svg class="art" viewBox="0 0 800 260" role="img" aria-label="海洋、海豹、魚群與珊瑚插圖">
+<g fill="#fff" opacity=".6"><circle class="bub" cx="120" cy="200" r="5"/><circle class="bub" cx="160" cy="220" r="3" style="animation-delay:2s"/><circle class="bub" cx="640" cy="210" r="6" style="animation-delay:1s"/><circle class="bub" cx="690" cy="230" r="4" style="animation-delay:3s"/></g>
+<g class="seal"><ellipse cx="400" cy="150" rx="110" ry="50" fill="#e8f2f8"/><circle cx="505" cy="125" r="36" fill="#e8f2f8"/><circle cx="518" cy="118" r="5" fill="#06294a"/><circle cx="535" cy="132" r="5" fill="#06294a"/><path d="M290 160 Q250 190 270 205 Q300 190 310 175Z" fill="#cfe3ef"/><g stroke="#06294a" stroke-width="2"><path d="M525 135l-18 4M525 140l-18 8"/></g></g>
+<g class="fish" fill="#ffd27a"><path d="M0 70q25-22 50 0q-25 22-50 0zM50 70l16-12v24z"/></g>
+<g class="fish" fill="#9fe3ff" style="animation-delay:-6s;animation-duration:18s"><path d="M0 110q20-18 40 0q-20 18-40 0zM40 110l13-10v20z"/></g>
+<path d="M0 215 Q100 195 200 215 T400 215 T600 215 T800 215 V260H0Z" fill="#0b5c8f"/>
+<g stroke-linecap="round" fill="none" stroke-width="7"><path d="M60 260v-35m0 20l-15-15m15 5l14-12" stroke="#ff8a7a"/><path d="M130 260v-28m0 12l-12-12m12 4l12-10" stroke="#ffb36b"/><path d="M700 260v-38m0 22l-16-16m16 6l15-13" stroke="#ff8a7a"/><path d="M750 260v-26m0 10l-11-11" stroke="#ffb36b"/></g></svg>
+</div></section>
+
+<section id="know"><div class="w rv">
+<h2>① 認識海豹油</h2><p class="sub">先弄清楚：它是什麼、哪些資訊已查證、哪些還不知道。</p>
+<div class="grid">
+<div class="card"><h4>海豹油是什麼？ <span class="tag t-ok">已查證</span></h4><p>海豹油（seal oil）是從海豹脂肪（blubber）提煉出的油脂，主要含 omega-3 脂肪酸。傳統上，北極原住民社群長期使用海豹的肉、皮與油脂。</p><p class="src">來源：歐盟執委會〈Trade in seal products〉說明（環境總署）。<a href="https://environment.ec.europa.eu/topics/nature-and-biodiversity/trade-seal-products_en" target="_blank" rel="noopener">連結</a></p></div>
+<div class="card"><h4>常見相關商品 <span class="tag t-w">部分待確認</span></h4><p>海豹產製品包含：海豹皮毛製品、海豹油（膠囊、保健食品）、海豹肉等。歐盟將「海豹產製品」定義為來自海豹的所有加工或未加工產品，含肉、油、脂肪、內臟與毛皮。</p><p class="src">來源：歐盟法規 (EC) No 1007/2009。<a href="https://eur-lex.europa.eu/eli/reg/2009/1007/oj/eng" target="_blank" rel="noopener">EUR-Lex</a>。台灣市面商品的實際來源比例：<b>尚待查證</b>。</p></div>
+<div class="card"><h4>健康功效 <span class="tag t-no">未經本站證實</span></h4><p>商品常宣稱有助心血管、關節等。本站<b>未</b>查證這些功效，也不提供醫療建議；請以主管機關核准的標示與醫師意見為準。</p></div>
+</div>
+<h3>海豹與牠們的家</h3>
+<div class="grid">
+<div class="card"><h4>豎琴海豹 Harp seal <span class="tag t-ok">已查證</span></h4><p>豐富的中型海豹，每年在北極與北大西洋之間遷徙，並在冰上或近冰處產仔（如聖羅倫斯灣與紐芬蘭外海）。冰況變化會影響幼仔存活。</p><p class="src">來源：加拿大漁業及海洋部 DFO，Science Advisory Report 2025/006。<a href="https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41282711.pdf" target="_blank" rel="noopener">PDF</a></p></div>
+<div class="card"><h4>灰海豹 Grey seal <span class="tag t-ok">已查證</span></h4><p>加拿大大西洋沿岸也有灰海豹的商業捕獵，數量遠少於豎琴海豹（見下方統計）。</p><p class="src">來源：DFO〈Statistics on the seal harvest〉。</p></div>
+<div class="card"><h4>其他海豹種類 <span class="tag t-w">待查證</span></h4><p>各國捕獵的海豹種類、南半球（如海狗）的利用情況與各自的保育現況，本站尚未逐一核對，請查閱 IUCN 紅色名錄。<a href="https://www.iucnredlist.org" target="_blank" rel="noopener">IUCN</a></p></div>
+</div>
+</div></section>
+
+<section id="trade" class="alt"><div class="w rv">
+<h2>② 國際貿易調查</h2><p class="sub">只放可查證的資料；找不到的，就誠實標「待查證」。</p>
+<h3>加拿大大西洋海豹捕獲量（官方統計）</h3>
+<div class="bars" id="bars" data-v='[["2023 豎琴",43000],["2024 豎琴",31000],["2023 灰海豹",886],["2024 灰海豹",2145]]'></div>
+<p class="src">來源：加拿大漁業及海洋部 DFO〈Statistics on the seal harvest〉，2023–2024 年；豎琴海豹數字四捨五入至千位。2024 年約有 4,160 名商業海豹執照持有人，其中估計不到 500 人實際活躍。<a href="https://www.dfo-mpo.gc.ca/fisheries-peches/seals-phoques/seal-stats-phoques-eng.html" target="_blank" rel="noopener">連結</a></p>
+<h3>主要國家／地區的角色與管制</h3>
+<div class="tw"><table><tr><th>國家／地區</th><th>角色與制度</th><th>狀態</th></tr>
+<tr><td>加拿大</td><td>有商業性海豹捕獵，採總可捕量（TAC）與執照管理；1971 年起導入配額管理。</td><td><span class="tag t-ok">已查證</span></td></tr>
+<tr><td>歐盟</td><td>2009 年法規 (EC) 1007/2009 禁止海豹產製品上市；例外含傳統因紐特社群捕獵。2015 年修法，刪除「海洋資源管理」例外以回應 WTO 裁決。</td><td><span class="tag t-ok">已查證</span></td></tr>
+<tr><td>挪威、格陵蘭、俄羅斯、美國（阿拉斯加）</td><td>與海豹捕獵或相關貿易有關；各國現行規定與貿易量本站<b>尚未逐一核實</b>。</td><td><span class="tag t-w">待查證</span></td></tr>
+<tr><td>美國</td><td>一般認為《海洋哺乳類保護法》（1972）限制海洋哺乳類產品進口，細節請查 NOAA。</td><td><span class="tag t-w">待查證</span></td></tr>
+<tr><td>台灣</td><td>海豹油的進口量、來源國與法規分類，本站未找到可靠公開統計。建議查詢財政部關務署進出口統計（依 HS 稅則）與衛福部、農業部公告。</td><td><span class="tag t-no">資料缺口</span></td></tr></table></div>
+<p class="src">來源：歐盟執委會與 EUR-Lex；歐洲議會立法觀察站（2015/0028(COD)）；DFO 管理計畫。</p>
+<div class="note"><b>為何沒有進出口金額圖表？</b>本站在製作時<b>沒有找到可核對的海豹油專屬貿易金額</b>，因此不放任何估計數字。你可自行查詢：<a href="https://comtradeplus.un.org" target="_blank" rel="noopener">UN Comtrade</a>、<a href="https://www.trade.gov.tw" target="_blank" rel="noopener">台灣貿易統計</a>。注意：海關稅則常把海豹產品混在較大類別，需小心解讀。</div>
+</div></section>
+
+<section id="wild"><div class="w rv">
+<h2>③ 野生動物保育問題</h2><p class="sub">不要假設「所有交易都違法」或「一定造成族群下降」。看證據。</p>
+<h3>以豎琴海豹為例：數量變化</h3>
+<div class="bars" id="pop" data-v='[["1990s 高峰",7500000],["2008 估計",8000000],["最新估計",5600000]]' data-unit="萬"></div>
+<p class="src">來源：DFO Science Advisory Report 2025/006（高峰約 750 萬，2022 年仔海豹產量為 1994 年以來最低）；SAR 2011/050（2008 年估計 800 萬）；Research Document 2025/070（最新估計約 560 萬，95% 可信區間 478–663 萬）。各次估計方法與模型不同，<b>不能直接當作精確的逐年趨勢</b>。</p>
+<div class="grid">
+<div class="card"><h4>已證實 <span class="tag t-ok">事實</span></h4><ul><li>豎琴海豹由加拿大與格陵蘭捕獵，並有漁業混獲。</li><li>DFO 模型顯示格陵蘭捕獵對族群動態有重要影響。</li><li>加拿大實際捕獲量低於過往年代的高配額。</li></ul></div>
+<div class="card"><h4>仍需研究 <span class="tag t-w">推測／待確認</span></h4><ul><li>捕獵、氣候變遷（海冰減少）與混獲各占多少影響？</li><li>海豹油需求對捕獵量的實際帶動程度。</li><li>對漁業、鱈魚等生態關係的影響，科學上仍有爭論。</li></ul></div>
+<div class="card"><h4>可能受影響的對象</h4><p>海豹本身、依賴海冰的生態系、沿海社區與原住民族生計、漁業與商業捕獵者、保健品與毛皮產業。各方利益不同，保育討論需兼顧生計與動物福利。</p></div>
+</div>
+<h3>各國如何管理？</h3>
+<div class="card"><p><b>加拿大：</b>以科學評估訂定總可捕量，並以「大西洋海豹管理策略」管理。<b>歐盟：</b>以動物福利與市場規範為由禁止多數海豹產品上市，WTO 2014 年上訴裁決維持歐盟制度的主要部分。<b>國際：</b>海豹各物種的 IUCN 與 CITES 地位不同，需逐種查證。</p><p class="src">來源：DFO；歐盟執委會；WTO DS400/DS401。<a href="https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds400-european-communities-measures-prohibiting-importation-and-marketing-seal-products_en" target="_blank" rel="noopener">WTO 案件</a></p></div>
+</div></section>
+
+<section id="quiz" class="alt"><div class="w rv">
+<h2>④ 消費者互動區：購買前，你會注意什麼？</h2><p class="sub">共 5 題，答完會看到你的消費檢查表。</p>
+<div class="card" id="qbox"></div>
+</div></section>
+
+<section id="act"><div class="w rv">
+<h2>⑤ 我們可以怎麼做？</h2><p class="sub">不是一定要「買」或「不買」，而是做有根據的選擇。</p>
+<div class="grid">
+<div class="card"><h4>🔍 查商品來源</h4><ol class="st"><li>看標示：原料動物、產地、製造商。</li><li>要求供應商提供來源與合法進口文件。</li><li>找不到來源就先不買。</li></ol></div>
+<div class="card"><h4>📜 查資料</h4><ol class="st"><li>IUCN 紅色名錄查物種現況。</li><li>CITES 物種資料庫查貿易規範。</li><li>向台灣農業部、衛福部詢問規定。</li></ol></div>
+<div class="card"><h4>🛒 負責任消費</h4><ol class="st"><li>比較不同 omega-3 來源（本站未評比功效）。</li><li>優先選擇有第三方永續認證且來源透明的產品。</li><li>聽取各方（保育團體、原住民社群、業者）說法。</li></ol></div>
+<div class="card"><h4>🌊 對應 SDG 14</h4><p>SDG 14 目標是保育並永續利用海洋資源。可參考聯合國 SDG 官網了解目標內容。<a href="https://sdgs.un.org/goals/goal14" target="_blank" rel="noopener">UN SDG 14</a></p></div>
+</div>
+</div></section>
+
+<footer><div class="w"><b>資料來源與免責</b><br>本站為教育用途，不構成法律、醫療或購買建議。數字皆標示來源；未能查證者標示「待查證」。主要來源：加拿大 DFO、歐盟執委會／EUR-Lex、WTO、IUCN、UN SDGs。資料可能更新，請以原始網站為準。<br>
+<a href="#home">回到頂端 ↑</a></div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+$('#mb').onclick=()=>$('#menu').classList.toggle('open');
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
+// 長條圖
+function bars(id){const el=$(id),d=JSON.parse(el.dataset.v),mx=Math.max(...d.map(x=>x[1])),u=el.dataset.unit;
+el.innerHTML=d.map(x=>`<div class="bar"><span>${x[0]}</span><i data-w="${Math.max(x[1]/mx*100,3)}">${u?(x[1]/10000).toLocaleString()+' 萬':x[1].toLocaleString()}</i></div>`).join('')}
+bars('#bars');bars('#pop');
+// 捲動動畫與導覽高亮
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%')}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const secs=[...document.querySelectorAll('section')];
+addEventListener('scroll',()=>{let cur=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});document.querySelectorAll('#menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))});
+// 小測驗
+const Q=[
+{q:'網路商店寫「100% 天然深海海豹油」，但沒有原料物種、產地或進口資訊。可信度如何？',o:['足夠可信，因為寫了天然','資訊不足，應先查證來源','只要價格高就可信'],a:1,e:'「天然」不等於來源透明。沒有物種、產地與合法進口文件，無法判斷是否符合各國規範，也無法評估對族群的影響。'},
+{q:'下列哪一項最能幫你查證一種野生動物的保育現況？',o:['商品廣告','IUCN 紅色名錄與 CITES 資料庫','親友推薦'],a:1,e:'IUCN 評估物種受威脅程度，CITES 規範國際貿易。例如豎琴海豹的整體族群在 DFO 報告中屬「豐富」，但各物種現況不同，需逐一查證。'},
+{q:'「海豹油交易一定違法，而且一定讓海豹滅絕。」這句話：',o:['正確','過度推論','只對台灣正確'],a:1,e:'加拿大有受管理的商業捕獵，歐盟則禁止多數產品上市；豎琴海豹數量也相當龐大。合法性看各國制度，族群影響則需科學評估，不能一概而論。'},
+{q:'購買前最重要的行動是？',o:['只看包裝設計','查標示、來源國、廠商與合法進口文件','看評論數量'],a:1,e:'可追溯的來源資訊，讓你判斷商品是否合法、原料是否永續，也是對供應鏈施加責任的第一步。'},
+{q:'關於海豹族群變化，下列哪個說法最嚴謹？',o:['捕獵是唯一原因','數量受捕獵、混獲、冰況等多因素影響，各因素比重仍在研究','與環境完全無關'],a:1,e:'DFO 指出仔海豹產量在 2022 年為 1994 年以來最低，並同時討論捕獵（含格陵蘭）與環境條件，但各因素比重屬於仍需研究的問題。'}];
+let i=0,sc=0,wrong=[];
+function show(){const b=$('#qbox');if(i>=Q.length){const p=sc/Q.length;b.innerHTML=`<h3>你的成績：${sc} / ${Q.length}</h3><p>${p>=.8?'做得很好！你已具備基本的查證思維。':p>=.5?'不錯，再多練習查證來源會更有把握。':'別擔心，回到前面章節複習，再試一次。'}</p>${wrong.length?'<p><b>可以再加強的觀念：</b></p><ul>'+wrong.map(w=>`<li>${w}</li>`).join('')+'</ul>':''}<p><b>購買前檢查表：</b>① 原料動物與產地？② 有合法進口／標示資訊？③ 物種在 IUCN／CITES 的現況？④ 是否有可信的第三方來源？</p><button class="btn2" id="rs">重新作答</button>`;$('#rs').onclick=()=>{i=0;sc=0;wrong=[];show()};return}
+const x=Q[i];b.innerHTML=`<div class="prog"><div style="width:${i/Q.length*100}%"></div></div><b>第 ${i+1} 題</b><p>${x.q}</p>`+x.o.map((t,k)=>`<button class="opt" data-k="${k}">${t}</button>`).join('')+`<div class="fb" id="fb"></div>`;
+b.querySelectorAll('.opt').forEach(btn=>btn.onclick=()=>{const k=+btn.dataset.k,ok=k===x.a;b.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(+o.dataset.k===x.a)o.classList.add('right')});if(!ok){btn.classList.add('wrong');wrong.push(x.e)}else sc++;const f=$('#fb');f.style.display='block';f.innerHTML=`<b>${ok?'答對了！':'再想想看。'}</b> ${x.e}<br><button class="btn2" id="nx">${i<Q.length-1?'下一題':'看結果'}</button>`;$('#nx').onclick=()=>{i++;show()}})}
+show();
+</script></body></html>
